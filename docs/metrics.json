@@ -1,5 +1,5 @@
 {
-  "maj": "2026-11-29T14:12:15",
+  "maj": "2026-11-30T01:20:01",
   "nb_activites": 10,
   "semaines": {
     "1": {
@@ -14906,13 +14906,36 @@
       "ctl": 5.8434396,
       "atl": 4.929878,
       "ramp_rate": -0.17324972,
-      "pas": 297,
+      "pas": 11799,
       "courbatures": null,
       "fatigue": null,
       "moral": null,
       "douleur_niveau": null,
       "commentaire": null,
       "sommeil_h": 7.1
+    },
+    {
+      "date": "2026-11-30",
+      "hrv": null,
+      "fc_repos": 59,
+      "poids": null,
+      "vo2max": null,
+      "readiness": null,
+      "sommeil_score": null,
+      "fc_sommeil": null,
+      "spo2": null,
+      "respiration": null,
+      "masse_grasse": null,
+      "ctl": 5.705953,
+      "atl": 4.2736025,
+      "ramp_rate": -0.16917372,
+      "pas": 95,
+      "courbatures": null,
+      "fatigue": null,
+      "moral": null,
+      "douleur_niveau": null,
+      "commentaire": null,
+      "sommeil_h": null
     }
   ],
   "derives": [
@@ -15066,7 +15089,7 @@
   },
   "actuel": {
     "hrv": 68.0,
-    "fc_repos": 53,
+    "fc_repos": 59,
     "poids": 81.0,
     "vo2max": 53.0,
     "readiness": null,
@@ -15075,10 +15098,10 @@
     "spo2": 98.0,
     "respiration": null,
     "masse_grasse": null,
-    "ctl": 5.8434396,
-    "atl": 4.929878,
-    "ramp_rate": -0.17324972,
-    "pas": 297,
+    "ctl": 5.705953,
+    "atl": 4.2736025,
+    "ramp_rate": -0.16917372,
+    "pas": 95,
     "courbatures": null,
     "fatigue": null,
     "moral": null,
@@ -15091,7 +15114,7 @@
   },
   "couverture": {
     "hrv": 84,
-    "fc_repos": 88,
+    "fc_repos": 89,
     "poids": 2,
     "vo2max": 8,
     "readiness": 0,
@@ -15100,17 +15123,17 @@
     "spo2": 1,
     "respiration": 0,
     "masse_grasse": 0,
-    "ctl": 89,
-    "atl": 89,
-    "ramp_rate": 82,
-    "pas": 88,
+    "ctl": 90,
+    "atl": 90,
+    "ramp_rate": 83,
+    "pas": 89,
     "courbatures": 0,
     "fatigue": 0,
     "moral": 0,
     "douleur_niveau": 0,
     "commentaire": 0
   },
-  "jours_wellness": 89,
+  "jours_wellness": 90,
   "zones_noms": [
     "Recovery",
     "Aerobic",
@@ -15122,7 +15145,7 @@
   ],
   "dates": {
     "hrv": "2026-11-29",
-    "fc_repos": "2026-11-29",
+    "fc_repos": "2026-11-30",
     "poids": "2026-10-22",
     "vo2max": "2026-09-27",
     "readiness": null,
@@ -15131,10 +15154,10 @@
     "spo2": "2026-09-04",
     "respiration": null,
     "masse_grasse": null,
-    "ctl": "2026-11-29",
-    "atl": "2026-11-29",
-    "ramp_rate": "2026-11-29",
-    "pas": "2026-11-29",
+    "ctl": "2026-11-30",
+    "atl": "2026-11-30",
+    "ramp_rate": "2026-11-30",
+    "pas": "2026-11-30",
     "courbatures": null,
     "fatigue": null,
     "moral": null,
@@ -15146,7 +15169,7 @@
     "cadence": "2026-10-03",
     "volume": "2026-10-03"
   },
-  "derniere_donnee": "2026-11-29",
+  "derniere_donnee": "2026-11-30",
   "derniere_seance": "2026-10-03",
   "journal": [
     {
@@ -15313,8 +15336,8 @@
   "garmin": {
     "etat": "ok",
     "message": "Collecte Garmin à jour.",
-    "nb_jours": 89,
-    "derniere_date": "2026-11-29",
+    "nb_jours": 90,
+    "derniere_date": "2026-11-30",
     "nb_activites": 39,
     "zones": {
       "bornes": [
@@ -18047,11 +18070,11 @@
         "fatigue_indice": 74
       },
       {
-        "pas": 297,
+        "pas": 11799,
         "sommeil_h": 7.1,
         "sommeil_score": 74.0,
         "body_battery": 58,
-        "stress": 32,
+        "stress": 45,
         "fc_repos": 53,
         "hrv": 68.0,
         "respiration_nuit": 13.0,
@@ -18065,33 +18088,63 @@
         "besoin_sommeil": 480,
         "vfc_bas": 62,
         "vfc_haut": 108,
-        "im_moderees": 0,
-        "im_intenses": 0,
+        "im_moderees": 2,
+        "im_intenses": 2,
         "fc_nuit": 59.0,
         "statut_vfc": "BALANCED",
         "body_battery_min": 5,
         "bb_recharge": 53,
-        "bb_depense": 0,
-        "stress_eleve_min": 54,
+        "bb_depense": 51,
+        "stress_eleve_min": 143,
         "date": "2026-11-29",
         "fatigue_indice": 47
+      },
+      {
+        "pas": 95,
+        "sommeil_h": null,
+        "sommeil_score": null,
+        "body_battery": 7,
+        "stress": 52,
+        "fc_repos": 59,
+        "hrv": null,
+        "respiration_nuit": null,
+        "poids": null,
+        "spo2": null,
+        "sommeil_profond": null,
+        "sommeil_paradoxal": null,
+        "sommeil_leger": null,
+        "sommeil_eveil": null,
+        "sommeil_duree": null,
+        "besoin_sommeil": null,
+        "vfc_bas": null,
+        "vfc_haut": null,
+        "im_moderees": 0,
+        "im_intenses": 0,
+        "fc_nuit": null,
+        "statut_vfc": null,
+        "body_battery_min": 7,
+        "bb_recharge": 0,
+        "bb_depense": 0,
+        "stress_eleve_min": 1,
+        "date": "2026-11-30",
+        "fatigue_indice": 75
       }
     ],
     "actuel": {
-      "pas": 297,
-      "pas_date": "2026-11-29",
+      "pas": 95,
+      "pas_date": "2026-11-30",
       "sommeil_h": 7.1,
       "sommeil_h_date": "2026-11-29",
       "sommeil_score": 74.0,
       "sommeil_score_date": "2026-11-29",
-      "body_battery": 58,
-      "body_battery_date": "2026-11-29",
-      "fatigue_indice": 47,
-      "fatigue_indice_date": "2026-11-29",
-      "stress": 32,
-      "stress_date": "2026-11-29",
-      "fc_repos": 53,
-      "fc_repos_date": "2026-11-29",
+      "body_battery": 7,
+      "body_battery_date": "2026-11-30",
+      "fatigue_indice": 75,
+      "fatigue_indice_date": "2026-11-30",
+      "stress": 52,
+      "stress_date": "2026-11-30",
+      "fc_repos": 59,
+      "fc_repos_date": "2026-11-30",
       "hrv": 68.0,
       "hrv_date": "2026-11-29",
       "respiration_nuit": 13.0,
@@ -18180,7 +18233,7 @@
     "marge_marathon_s": 29
   },
   "adaptation": {
-    "semaine_courante": 12,
+    "semaine_courante": 13,
     "observance": {
       "semaines": [
         {
@@ -18303,6 +18356,17 @@
           "renfo_fait": 0,
           "ratio": 0.0,
           "pause": true
+        },
+        {
+          "semaine": 12,
+          "km_prevu": 25.5,
+          "km_fait": 0.0,
+          "seances_prevues": 3,
+          "seances_faites": 0,
+          "renfo_prevu": 2,
+          "renfo_fait": 0,
+          "ratio": 0.0,
+          "pause": true
         }
       ],
       "fenetre": [
@@ -18323,19 +18387,19 @@
       "composantes": [
         {
           "nom": "Variabilité cardiaque",
-          "valeur": "-3 %",
+          "valeur": "-2 %",
           "points": 4,
           "max": 30
         },
         {
           "nom": "FC de repos",
           "valeur": "+2 bpm",
-          "points": 9,
+          "points": 10,
           "max": 20
         },
         {
           "nom": "Dette de sommeil",
-          "valeur": "7,3 h sur la semaine",
+          "valeur": "7,6 h sur la semaine",
           "points": 15,
           "max": 15
         }
@@ -18353,21 +18417,6 @@
     },
     "semaines_ajustees": [
       {
-        "semaine": 12,
-        "motif": "pause",
-        "volume_origine": 25.5,
-        "volume_adapte": 0,
-        "longue_origine": 14,
-        "longue_adapte": 0,
-        "seance1_origine": 35,
-        "seance1_adapte": null,
-        "seance2_origine": 35,
-        "seance2_adapte": null,
-        "sans_qualite": true,
-        "jours_en_pause": 7,
-        "libelle": "Arrêt médical"
-      },
-      {
         "semaine": 13,
         "motif": "pause",
         "volume_origine": 30.1,
@@ -18377,6 +18426,21 @@
         "seance1_origine": 30,
         "seance1_adapte": null,
         "seance2_origine": 25,
+        "seance2_adapte": null,
+        "sans_qualite": true,
+        "jours_en_pause": 7,
+        "libelle": "Arrêt médical"
+      },
+      {
+        "semaine": 14,
+        "motif": "pause",
+        "volume_origine": 20.7,
+        "volume_adapte": 0,
+        "longue_origine": 10,
+        "longue_adapte": 0,
+        "seance1_origine": 30,
+        "seance1_adapte": null,
+        "seance2_origine": 35,
         "seance2_adapte": null,
         "sans_qualite": true,
         "jours_en_pause": 7,
@@ -18402,7 +18466,8 @@
           10,
           11,
           12,
-          13
+          13,
+          14
         ],
         "base_avant_km": 18.3,
         "reprise": [],
@@ -18556,6 +18621,21 @@
             "sans_qualite": true,
             "jours_en_pause": 7,
             "libelle": "Arrêt médical"
+          },
+          {
+            "semaine": 14,
+            "motif": "pause",
+            "volume_origine": 20.7,
+            "volume_adapte": 0,
+            "longue_origine": 10,
+            "longue_adapte": 0,
+            "seance1_origine": 30,
+            "seance1_adapte": null,
+            "seance2_origine": 35,
+            "seance2_adapte": null,
+            "sans_qualite": true,
+            "jours_en_pause": 7,
+            "libelle": "Arrêt médical"
           }
         ]
       }
@@ -18585,20 +18665,6 @@
   },
   "programme": [
     {
-      "semaine": 12,
-      "lundi": "2026-11-23",
-      "dimanche": "2026-11-29",
-      "bloc": "Bloc 1",
-      "note": "Repos : pas de course ni de renforcement cette semaine.",
-      "phase_calisthenie": "Force et compétences",
-      "phase_quoi": "Dix semaines sur le muscle-up et l'ATR libre, pendant que la course monte.",
-      "volume_km": 0,
-      "adapte": true,
-      "motif": "pause",
-      "repos": true,
-      "seances": []
-    },
-    {
       "semaine": 13,
       "lundi": "2026-11-30",
       "dimanche": "2026-12-06",
@@ -18617,177 +18683,14 @@
       "lundi": "2026-12-07",
       "dimanche": "2026-12-13",
       "bloc": "Bloc 2",
-      "note": "Récupération après le semi. Rien au-dessus de l'endurance fondamentale.",
+      "note": "Repos : pas de course ni de renforcement cette semaine.",
       "phase_calisthenie": "Force et compétences",
       "phase_quoi": "Dix semaines sur le muscle-up et l'ATR libre, pendant que la course monte.",
-      "volume_km": 20.7,
-      "adapte": false,
-      "motif": null,
-      "repos": false,
-      "seances": [
-        {
-          "type": "course",
-          "nom": "Endurance fondamentale",
-          "duree_min": 30,
-          "pourquoi": "Construit la base aérobie. Ne compte que si elle reste lente.",
-          "etapes": [
-            {
-              "nom": "Endurance",
-              "zone": "ef",
-              "duree_s": 1800,
-              "distance_m": null,
-              "allure_rapide_s_km": 360,
-              "allure_lente_s_km": 399,
-              "allure_texte": "6:00 à 6:39 /km",
-              "consigne": "Conversation entière possible. Sinon, ralentis."
-            }
-          ],
-          "jour_suggere": "mardi",
-          "souplesse": "libre",
-          "contrainte": null,
-          "ordre": 1
-        },
-        {
-          "type": "course",
-          "nom": "Endurance fondamentale",
-          "duree_min": 35,
-          "pourquoi": "Construit la base aérobie. Ne compte que si elle reste lente.",
-          "etapes": [
-            {
-              "nom": "Endurance",
-              "zone": "ef",
-              "duree_s": 2100,
-              "distance_m": null,
-              "allure_rapide_s_km": 360,
-              "allure_lente_s_km": 399,
-              "allure_texte": "6:00 à 6:39 /km",
-              "consigne": "Conversation entière possible. Sinon, ralentis."
-            }
-          ],
-          "jour_suggere": "jeudi",
-          "souplesse": "libre",
-          "contrainte": null,
-          "ordre": 2
-        },
-        {
-          "type": "course",
-          "nom": "Sortie longue 10 km",
-          "distance_km": 10,
-          "pourquoi": "La séance qui décide d'un marathon : réserves, appuis, tolérance à l'inconfort.",
-          "etapes": [
-            {
-              "nom": "Endurance",
-              "zone": "ef",
-              "duree_s": null,
-              "distance_m": 10000,
-              "allure_rapide_s_km": 360,
-              "allure_lente_s_km": 399,
-              "allure_texte": "6:00 à 6:39 /km",
-              "consigne": "Allure constante. Bois toutes les 20 min au-delà de 1 h 30."
-            }
-          ],
-          "jour_suggere": "samedi",
-          "souplesse": "espacee",
-          "contrainte": "Au moins 48 h après la séance de qualité.",
-          "ordre": 3
-        },
-        {
-          "type": "renfo",
-          "nom": "Vers le muscle-up",
-          "discipline": "calisthénie",
-          "phase": "Force et compétences",
-          "pourquoi": "Pas plus de tractions : de la hauteur, une transition apprise à part, un dos horizontal.",
-          "exos": [
-            {
-              "nom": "Tractions lestées",
-              "series": "5 × 5, 1 répétition de réserve",
-              "consigne": "Le lest rend la traction à vide facile, rien de plus.",
-              "progression": "5 séries sans ralentir : ajoute 2,5 kg."
-            },
-            {
-              "nom": "Tractions explosives",
-              "series": "5 × 3",
-              "consigne": "Le plus haut possible, poitrine vers la barre. Repos complet.",
-              "progression": "Barre au bas du sternum : tu as la hauteur."
-            },
-            {
-              "nom": "Négatifs de muscle-up",
-              "series": "4 × 3",
-              "consigne": "Départ en appui bras tendus, descente en 5 secondes.",
-              "progression": "Les 3 contrôlés : tente le mouvement complet."
-            },
-            {
-              "nom": "Front lever groupé",
-              "series": "5 × 15 s",
-              "consigne": "Bras tendus, dos rond, bassin à hauteur des épaules.",
-              "progression": "Une jambe tendue, puis demi-écart, puis jambes tendues."
-            },
-            {
-              "nom": "Rowing inversé pieds surélevés",
-              "series": "3 × 10",
-              "consigne": "Le dos horizontal, que la traction verticale ne travaille pas.",
-              "progression": null
-            }
-          ],
-          "note": "Semaine allégée : retire une série à chaque exercice ici aussi.",
-          "allege": true,
-          "jour_suggere": "mercredi",
-          "souplesse": "libre",
-          "contrainte": "N'importe quel jour, sauf la veille de la sortie longue.",
-          "ordre": 4
-        },
-        {
-          "type": "renfo",
-          "nom": "Vers l'ATR libre",
-          "discipline": "calisthénie",
-          "phase": "Force et compétences",
-          "pourquoi": "L'équilibre se joue aux poignets, pas aux épaules. Le mur s'installe, puis se quitte.",
-          "exos": [
-            {
-              "nom": "Dips lestés",
-              "series": "4 × 6",
-              "consigne": "Comme la traction : le poids de corps doit rester facile.",
-              "progression": "4 × 8 : ajoute 2,5 kg."
-            },
-            {
-              "nom": "ATR dos au mur",
-              "series": "5 × 40 s",
-              "consigne": "Talons au mur, corps aligné. Cherche à décoller les talons.",
-              "progression": "40 s tenues : éloigne les mains de 10 cm."
-            },
-            {
-              "nom": "Pompes ATR au mur",
-              "series": "4 × 5",
-              "consigne": "Face au mur, tête qui frôle le sol.",
-              "progression": "Mains sur des cales pour gagner l'amplitude."
-            },
-            {
-              "nom": "Pompes pseudo-planche",
-              "series": "3 × 8",
-              "consigne": "Mains aux hanches, coudes au corps, épaules devant.",
-              "progression": null
-            },
-            {
-              "nom": "L-sit",
-              "series": "4 × 30 s",
-              "consigne": "Jambes tendues, pointes de pieds tirées.",
-              "progression": "40 s tenues : passe au V-sit."
-            },
-            {
-              "nom": "Ischios nordiques",
-              "series": "3 × 6",
-              "consigne": "Descente freinée. C'est l'ischio qui lâche sur les sorties longues.",
-              "progression": null
-            }
-          ],
-          "note": "Semaine allégée : retire une série à chaque exercice ici aussi.",
-          "allege": true,
-          "jour_suggere": "vendredi",
-          "souplesse": "libre",
-          "contrainte": "N'importe quel jour, sauf la veille de la sortie longue.",
-          "ordre": 5
-        }
-      ]
+      "volume_km": 0,
+      "adapte": true,
+      "motif": "pause",
+      "repos": true,
+      "seances": []
     },
     {
       "semaine": 15,
