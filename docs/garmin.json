@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-01",
+ "maj": "2026-12-02",
  "jours": {
   "2026-09-02": {
    "body_battery": 77,
@@ -1769,13 +1769,13 @@
   },
   "2026-12-01": {
    "body_battery": 89,
-   "body_battery_min": 12,
+   "body_battery_min": 11,
    "bb_recharge": 77,
-   "bb_depense": 68,
-   "stress": 30,
-   "stress_eleve_min": 53,
+   "bb_depense": 80,
+   "stress": 34,
+   "stress_eleve_min": 108,
    "im_moderees": 0,
-   "im_intenses": 0,
+   "im_intenses": 2,
    "sommeil_profond": 67,
    "sommeil_paradoxal": 91,
    "sommeil_leger": 214,
@@ -1787,6 +1787,27 @@
    "statut_vfc": "BALANCED",
    "vfc_bas": 62,
    "vfc_haut": 106
+  },
+  "2026-12-02": {
+   "body_battery": 47,
+   "body_battery_min": 5,
+   "bb_recharge": 42,
+   "bb_depense": 30,
+   "stress": 40,
+   "stress_eleve_min": 57,
+   "im_moderees": 9,
+   "im_intenses": 21,
+   "sommeil_profond": 33,
+   "sommeil_paradoxal": 47,
+   "sommeil_leger": 198,
+   "sommeil_eveil": 13,
+   "sommeil_duree": 278,
+   "respiration_nuit": 12.0,
+   "fc_nuit": 59.0,
+   "besoin_sommeil": 510,
+   "statut_vfc": "BALANCED",
+   "vfc_bas": 62,
+   "vfc_haut": 105
   }
  },
  "activites": {
@@ -2221,6 +2242,17 @@
    "longueurs": 63,
    "record": true,
    "bassin_m": 25
+  },
+  "25267168031": {
+   "te_aerobie": 2.4000000953674316,
+   "te_anaerobie": 1.0,
+   "te_label": "RECOVERY",
+   "im_moderees": 9,
+   "im_intenses": 19,
+   "swolf": 45.0,
+   "longueurs": 48,
+   "record": false,
+   "bassin_m": 25
   }
  },
  "zones": {
@@ -2238,7 +2270,7 @@
  },
  "age_forme": {
   "age_forme": 18,
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "jours_intenses": 1.6,
   "jours_intenses_cible": 3
  }
