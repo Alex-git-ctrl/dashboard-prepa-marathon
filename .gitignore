@@ -14,3 +14,5 @@ data/raw/
 __pycache__/
 *.pyc
 journaux/
+# Index local CodeGraph
+.codegraph/

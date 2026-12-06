@@ -247,6 +247,87 @@ Historique : repos médical prescrit du 04/10/2026 au 18/10/2026 (déclaré le
 attendant l'avis médical (au moins jusqu'au 08/11/2026). Aucune reprise n'est
 programmée.
 
+### Blessure de l'automne 2026 : jambe gauche, au-dessus de la cheville
+
+**Sous-section privée : ne jamais la committer.** Le dépôt est public, et ce
+sont des données de santé. Elle vit seulement dans le `CLAUDE.md` local ; un
+commit de `CLAUDE.md` doit l'exclure (indexer une version sans elle).
+
+Sources : ce qu'Alex a rapporté le 18/10/2026 (deux avis médicaux), sa fiche
+« Rééducation cheville » du 03/10/2026 faite dans l'app Claude (artifact
+https://claude.ai/artifact/TWwF1XoDfNyufwPBpskCs5), et les données de la
+montre relevées le 18/10/2026.
+
+**Antécédent : fracture de fatigue il y a environ six ans, à peu près dans
+la même zone.** C'est un facteur de récidive : rampe prudente pour toute la
+suite de la préparation, pas seulement pendant la reprise.
+
+Symptômes, depuis début octobre 2026 :
+- douleur juste au-dessus de la cheville gauche, côté extérieur, apparue
+  après une course ;
+- douleur à la marche et à la course, pas au repos ni la nuit ;
+- douleur diffuse avec un pic sur un point précis, sans savoir s'il est sur
+  l'os ou sur le tendon ;
+- léger gonflement visible malgré la glace et les anti-inflammatoires ;
+- depuis le 13/10 : douleur variable à la marche, environ 2/10 en fin de
+  journée ;
+- une reprise après 3 à 4 jours d'arrêt a réveillé la douleur, séance non
+  terminée. Très probablement la sortie du 03/10 : 1,59 km en 10 min pour
+  12 km prévus.
+
+Avis médicaux :
+1. Premier médecin : inflammation, deux semaines de repos, gel et
+   anti-inflammatoire par voie orale, sans examen. Alex n'avait pas confiance
+   dans cet avis. C'est lui qui a fixé le premier repos (04/10 au 18/10).
+2. Second médecin : **fracture de fatigue probable**. Un à deux mois de
+   repos, IRM prévue, renforcement musculaire autorisé, et une ampoule de
+   vitamine D conseillée pour éviter une récidive.
+
+**La prochaine étape clé est le résultat de l'IRM.** C'est lui qui fixera la
+fin de l'arrêt (champ `fin` de `data/pauses.json`) et le protocole de retour.
+
+La préparation :
+- environ 20 km par semaine avant l'arrêt (18,3 km de moyenne sur S1 à S3
+  dans Intervals.icu) ;
+- le semi du 05/12/2026 est compromis. Il n'est pas retiré du plan : à
+  décider avec Alex après l'IRM, sachant que c'est aussi le jalon qui fixe
+  l'allure marathon (voir « Le plan ») ;
+- pendant l'arrêt : natation, Vélib électrique quand c'est possible,
+  renforcement musculaire.
+
+Données de la montre pendant l'arrêt (04/10 au 17/10) : aucune course depuis
+le 03/10, aucune douleur notée dans le journal Intervals.icu, 2 500 à
+10 600 pas par jour. VFC très basse deux nuits, 53 ms le 10/10 et 49 ms le
+17/10 (avec 4,5 h de sommeil), pour 85 à 100 ms d'habitude.
+
+La fiche « Rééducation cheville » du 03/10 a été écrite AVANT les avis
+médicaux, sur l'hypothèse d'un tendon. Son principe reste utile (progresser
+par critères, règle de douleur sur 10), mais elle ne s'applique pas telle
+quelle à une fracture de fatigue : la course-marche et les exercices en
+charge sur la jambe attendent l'avis médical. Ce qu'elle contient :
+- quatre étapes, chacune avec son critère de passage : repos relatif (la
+  marche ne fait plus mal) ; renforcement sous 3/10 de douleur (20 montées
+  sur pointes sur une jambe, sans douleur) ; course-marche, 1 min de course
+  et 1 min de marche, 10 fois (3 séances sans douleur, ni pendant ni le
+  lendemain) ; course continue à +10 % par semaine au plus, ni fractionné ni
+  côtes les deux premières semaines ;
+- quatre exercices : isométrique mollet, montées sur pointes lentes,
+  cheville à l'élastique, équilibre sur une jambe ;
+- la douleur sur 10 : de 0 à 2 on continue, 3 est acceptable si c'est passé
+  le lendemain matin, à 4 et plus on recule d'une étape ;
+- reconsulter si : gonflement, douleur vive sur un point précis de l'os,
+  douleur la nuit ou au repos, pas d'amélioration nette en deux semaines.
+  Gonflement et point précis étaient déjà là, d'où le second avis.
+
+Après l'IRM :
+- renseigner `fin` dans `data/pauses.json` avec la date donnée par le
+  médecin ;
+- confronter la reprise automatique (50 %, 75 %, puis 100 % de 18,3 km, en
+  footings continus) au protocole du médecin AVANT qu'elle ne s'affiche. Le
+  protocole médical prime sur le calcul : s'il demande de la course-marche
+  ou une progression plus lente, adapter `adaptation.py` d'abord ;
+- trancher avec Alex le sort du semi du 05/12.
+
 ## En local
 
 ```bash
@@ -278,3 +359,9 @@ Deux écarts entre le dépôt et un résumé fourni par Alex depuis l'app Claude
 Le résumé de l'app mentionnait aussi un profil hors périmètre de ce dépôt
 (musculation/calisthenics, basket, foot en loisir, douleur en supination) :
 rien de tout ça n'est suivi ici, ce dépôt ne couvre que la course à pied.
+
+## Sous-projet `CadranAlex/`
+
+Cadran Connect IQ (Monkey C) pour la Forerunner 265, indépendant du pipeline
+du dashboard. Il a son propre `CLAUDE.md` : le lire avant d'y toucher. Sa clé
+de signature est exclue par `CadranAlex/.gitignore` (dépôt public).

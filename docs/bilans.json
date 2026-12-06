@@ -112,16 +112,12 @@
   "abrege": true
  },
  {
+  "quand": "2026-10-25T21:13:51",
   "verdict": "trop_tot",
   "confiance": "faible",
   "titre": "Arrêt toujours ouvert, dette de sommeil réduite",
   "essentiel": "Septième semaine sans course sur 0 km prévu, et aucune donnée de course depuis le 3 octobre : rien de mesurable avant l'avis médical.",
-  "ou_tu_en_es": "Trois semaines pleines avant l'arrêt : 88 % du volume prévu (54,9 km sur 62,4). Depuis le dernier bilan, la dette de sommeil tombe de 5,0 à 2,7 h et la fatigue recule de 1,59 point par semaine. L'activité reste réelle : 100 min de vélo et natation cette semaine, 213 la précédente ; la VFC reste basse à 55 ms contre 81.",
-  "viser_plus_haut": "Non, pas tant que l'arrêt est ouvert : confiance faible, zéro kilomètre depuis le 3 octobre. La projection à 3h39 vient d'un 10 km réellement couru, mais pour trancher il faut l'avis médical et quatre semaines pleines.",
-  "a_changer": "Consigne tenue : 0 km, et la dette de sommeil passée de 5,0 à 2,7 h. Priorité unique des deux semaines : finir d'effacer ces 2,7 h, et aucune course avant l'avis médical, le 8 novembre restant un plancher.",
-  "quand": "2026-10-25T21:13:51",
-  "empreinte": "3d3254a563c0b38a",
-  "source": "claude_conversation"
+  "abrege": true
  },
  {
   "verdict": "trop_tot",
@@ -205,6 +201,18 @@
   "a_changer": "Priorité suivie pour la première fois : la dette de sommeil passe de 7,8 à 6,8 h, dernière nuit mesurée à 7,2 h. Même cible sur deux semaines, sous 5 h, et l'arrêt reste ouvert sans date de reprise.",
   "quand": "2026-11-27T11:14:07",
   "empreinte": "37adf761c1af33fb",
+  "source": "claude_conversation"
+ },
+ {
+  "verdict": "trop_tot",
+  "confiance": "faible",
+  "titre": "Arrêt ouvert, sommeil en progrès lent",
+  "essentiel": "Neuf semaines à 0 km depuis le 3 octobre, mais la natation tient le cardio : 26 minutes le 3 décembre, effet aérobie 3,1.",
+  "ou_tu_en_es": "Depuis le bilan du 27 novembre, la dette de sommeil descend encore, de 6,8 à 6,3 h, et deux natations s'ajoutent les 2 et 3 décembre. La semaine 13 affiche 51 minutes d'autres sports, contre 55 la semaine passée. VFC à 91 ms contre 68 de moyenne, FC de repos à 48 : coût faible, indice 21.",
+  "viser_plus_haut": "Non : la projection à 3h39 repose sur un 10 km du 27 septembre, suivi de neuf semaines sans course, donc la confiance reste faible. Pour trancher, il faudra l'avis médical, un retour à 30 km hebdomadaires, puis un 10 km chronométré.",
+  "a_changer": "Priorité suivie une deuxième fois : la dette de sommeil passe de 6,8 à 6,3 h, dernière nuit à 8,9 h. Même cible sur deux semaines, sous 5 h, et pas de course avant l'avis médical.",
+  "quand": "2026-12-06T22:01:10",
+  "empreinte": "6ae4095ab655b02b",
   "source": "claude_conversation"
  }
 ]
