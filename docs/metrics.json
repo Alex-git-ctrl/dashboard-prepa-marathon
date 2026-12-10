@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-10T08:16:44",
+  "maj": "2026-12-10T20:50:01",
   "nb_activites": 10,
   "semaines": {
     "1": {
@@ -15200,7 +15200,7 @@
     {
       "date": "2026-12-10",
       "hrv": 59.0,
-      "fc_repos": 53,
+      "fc_repos": 56,
       "poids": null,
       "vo2max": null,
       "readiness": null,
@@ -15212,7 +15212,7 @@
       "ctl": 5.0893526,
       "atl": 2.4216468,
       "ramp_rate": -0.92300797,
-      "pas": 154,
+      "pas": 5673,
       "courbatures": null,
       "fatigue": null,
       "moral": null,
@@ -15372,7 +15372,7 @@
   },
   "actuel": {
     "hrv": 59.0,
-    "fc_repos": 53,
+    "fc_repos": 56,
     "poids": 81.0,
     "vo2max": 53.0,
     "readiness": null,
@@ -15384,7 +15384,7 @@
     "ctl": 5.0893526,
     "atl": 2.4216468,
     "ramp_rate": -0.92300797,
-    "pas": 154,
+    "pas": 5673,
     "courbatures": null,
     "fatigue": null,
     "moral": null,
@@ -18683,12 +18683,12 @@
         "fatigue_indice": 27
       },
       {
-        "pas": 154,
+        "pas": 5673,
         "sommeil_h": 7.1,
         "sommeil_score": 58.0,
         "body_battery": 40,
-        "stress": 33,
-        "fc_repos": 53,
+        "stress": 38,
+        "fc_repos": 56,
         "hrv": 59.0,
         "respiration_nuit": 14.0,
         "poids": null,
@@ -18707,14 +18707,14 @@
         "statut_vfc": "BALANCED",
         "body_battery_min": 5,
         "bb_recharge": 35,
-        "bb_depense": 1,
-        "stress_eleve_min": 6,
+        "bb_depense": 29,
+        "stress_eleve_min": 32,
         "date": "2026-12-10",
-        "fatigue_indice": 65
+        "fatigue_indice": 73
       }
     ],
     "actuel": {
-      "pas": 154,
+      "pas": 5673,
       "pas_date": "2026-12-10",
       "sommeil_h": 7.1,
       "sommeil_h_date": "2026-12-10",
@@ -18722,11 +18722,11 @@
       "sommeil_score_date": "2026-12-10",
       "body_battery": 40,
       "body_battery_date": "2026-12-10",
-      "fatigue_indice": 65,
+      "fatigue_indice": 73,
       "fatigue_indice_date": "2026-12-10",
-      "stress": 33,
+      "stress": 38,
       "stress_date": "2026-12-10",
-      "fc_repos": 53,
+      "fc_repos": 56,
       "fc_repos_date": "2026-12-10",
       "hrv": 59.0,
       "hrv_date": "2026-12-10",
@@ -18987,7 +18987,7 @@
         },
         {
           "nom": "FC de repos",
-          "valeur": "-4 bpm",
+          "valeur": "-3 bpm",
           "points": 0,
           "max": 20
         },
