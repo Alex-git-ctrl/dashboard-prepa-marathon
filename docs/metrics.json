@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-11T09:43:38",
+  "maj": "2026-12-11T21:55:42",
   "nb_activites": 10,
   "semaines": {
     "1": {
@@ -15235,7 +15235,7 @@
       "ctl": 4.969609,
       "atl": 2.099272,
       "ramp_rate": -0.9012909,
-      "pas": 642,
+      "pas": 9219,
       "courbatures": null,
       "fatigue": null,
       "moral": null,
@@ -15407,7 +15407,7 @@
     "ctl": 4.969609,
     "atl": 2.099272,
     "ramp_rate": -0.9012909,
-    "pas": 642,
+    "pas": 9219,
     "courbatures": null,
     "fatigue": null,
     "moral": null,
@@ -15644,7 +15644,7 @@
     "message": "Collecte Garmin à jour.",
     "nb_jours": 101,
     "derniere_date": "2026-12-11",
-    "nb_activites": 42,
+    "nb_activites": 43,
     "zones": {
       "bornes": [
         99,
@@ -15660,8 +15660,8 @@
     },
     "age_forme": {
       "age_forme": 18,
-      "date": "2026-12-09",
-      "jours_intenses": 1.5,
+      "date": "2026-12-11",
+      "jours_intenses": 1.6,
       "jours_intenses_cible": 3
     }
   },
@@ -18736,11 +18736,11 @@
         "fatigue_indice": 73
       },
       {
-        "pas": 642,
+        "pas": 9219,
         "sommeil_h": 4.4,
         "sommeil_score": 39.0,
         "body_battery": 25,
-        "stress": 35,
+        "stress": 50,
         "fc_repos": 53,
         "hrv": 60.0,
         "respiration_nuit": 13.0,
@@ -18754,20 +18754,20 @@
         "besoin_sommeil": 540,
         "vfc_bas": 63,
         "vfc_haut": 102,
-        "im_moderees": 0,
-        "im_intenses": 0,
+        "im_moderees": 10,
+        "im_intenses": 26,
         "fc_nuit": 62.0,
         "statut_vfc": "BALANCED",
         "body_battery_min": 5,
         "bb_recharge": 20,
-        "bb_depense": 0,
-        "stress_eleve_min": 13,
+        "bb_depense": 20,
+        "stress_eleve_min": 166,
         "date": "2026-12-11",
         "fatigue_indice": 64
       }
     ],
     "actuel": {
-      "pas": 642,
+      "pas": 9219,
       "pas_date": "2026-12-11",
       "sommeil_h": 4.4,
       "sommeil_h_date": "2026-12-11",
@@ -18777,7 +18777,7 @@
       "body_battery_date": "2026-12-11",
       "fatigue_indice": 64,
       "fatigue_indice_date": "2026-12-11",
-      "stress": 35,
+      "stress": 50,
       "stress_date": "2026-12-11",
       "fc_repos": 53,
       "fc_repos_date": "2026-12-11",
