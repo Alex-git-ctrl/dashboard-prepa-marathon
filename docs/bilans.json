@@ -120,16 +120,12 @@
   "abrege": true
  },
  {
+  "quand": "2026-10-26T22:17:59",
   "verdict": "trop_tot",
   "confiance": "faible",
   "titre": "Arrêt toujours ouvert, huitième semaine sans course",
   "essentiel": "Aucun kilomètre couru depuis le 3 octobre, et la dette de sommeil est remontée de 2,7 à 2,9 h sur la semaine.",
-  "ou_tu_en_es": "Sept semaines terminées sur 27, dont les trois dernières à 0 km sur 0 prévu : consigne tenue. Depuis le bilan d'hier, un seul changement, la dette de sommeil qui passe de 2,7 à 2,9 h. L'activité reste réelle avec 100 minutes de natation et vélo électrique en semaine 7, et la fatigue baisse de 1,29 point par semaine.",
-  "viser_plus_haut": "Non, pas maintenant : la projection à 3h39 (5:11/km) repose sur un 10 km du 27 septembre, avec quatre semaines sans course derrière. Pour trancher, il faudra l'avis médical, une reprise tenue vers 30 km par semaine, puis un test chronométré.",
-  "a_changer": "Priorité pas suivie jusqu'au bout : le 0 km tient, mais les 2,7 h de dette de sommeil sont devenues 2,9 h. Sur deux semaines : dormir, garder ces 100 minutes de natation et vélo, aucune course avant l'avis médical.",
-  "quand": "2026-10-26T22:17:59",
-  "empreinte": "4f284e56964bd537",
-  "source": "claude_conversation"
+  "abrege": true
  },
  {
   "verdict": "trop_tot",
@@ -213,6 +209,18 @@
   "a_changer": "Priorité suivie une deuxième fois : la dette de sommeil passe de 6,8 à 6,3 h, dernière nuit à 8,9 h. Même cible sur deux semaines, sous 5 h, et pas de course avant l'avis médical.",
   "quand": "2026-12-06T22:01:10",
   "empreinte": "6ae4095ab655b02b",
+  "source": "claude_conversation"
+ },
+ {
+  "verdict": "trop_tot",
+  "confiance": "faible",
+  "titre": "Arrêt ouvert, dixième semaine sans course",
+  "essentiel": "Dix semaines à 0 km depuis le 3 octobre, et aucune activité enregistrée depuis la natation du 3 décembre.",
+  "ou_tu_en_es": "Semaine 14 sous arrêt médical, cible à 0 km, donc rien de manqué. Depuis le bilan du 6 décembre, le seul changement est un blanc de neuf jours : les séances de natation s'arrêtent au 3 décembre. La forme de fond descend à 4,85 (moyenne 5,78) et la VFC marque 53 ms contre 71,4 de moyenne.",
+  "viser_plus_haut": "Non, et la confiance reste faible : la projection 3h39 vient d'un 10 km couru le 27 septembre, soit avant dix semaines sans course. Pour trancher, il faut l'avis médical, puis un 10 km de contrôle après reprise.",
+  "a_changer": "Priorité suivie une troisième fois : la dette de sommeil passe de 6,3 à 6,0 h, dernière nuit à 7,5 h. Même cible sur deux semaines, sous 5 h, et pas de course avant l'avis médical.",
+  "quand": "2026-12-12T14:36:32",
+  "empreinte": "d56027b1d130d578",
   "source": "claude_conversation"
  }
 ]
