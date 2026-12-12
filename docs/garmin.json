@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-11",
+ "maj": "2026-12-12",
  "jours": {
   "2026-09-02": {
    "body_battery": 77,
@@ -1982,8 +1982,8 @@
    "body_battery_min": 5,
    "bb_recharge": 20,
    "bb_depense": 20,
-   "stress": 50,
-   "stress_eleve_min": 166,
+   "stress": 53,
+   "stress_eleve_min": 207,
    "im_moderees": 10,
    "im_intenses": 26,
    "sommeil_profond": 31,
@@ -1997,6 +1997,16 @@
    "statut_vfc": "BALANCED",
    "vfc_bas": 63,
    "vfc_haut": 102
+  },
+  "2026-12-12": {
+   "body_battery": 5,
+   "body_battery_min": 5,
+   "bb_recharge": 0,
+   "bb_depense": 0,
+   "stress": 70,
+   "stress_eleve_min": 93,
+   "im_moderees": 0,
+   "im_intenses": 0
   }
  },
  "activites": {
