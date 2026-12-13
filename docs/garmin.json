@@ -2020,14 +2020,25 @@
    "vfc_haut": 102
   },
   "2026-12-13": {
-   "body_battery": 5,
+   "body_battery": 17,
    "body_battery_min": 5,
-   "bb_recharge": 0,
-   "bb_depense": 0,
-   "stress": 72,
-   "stress_eleve_min": 86,
+   "bb_recharge": 12,
+   "bb_depense": 1,
+   "stress": 62,
+   "stress_eleve_min": 130,
    "im_moderees": 0,
-   "im_intenses": 0
+   "im_intenses": 0,
+   "sommeil_profond": 75,
+   "sommeil_paradoxal": 0,
+   "sommeil_leger": 235,
+   "sommeil_eveil": 4,
+   "sommeil_duree": 310,
+   "respiration_nuit": 16.0,
+   "fc_nuit": 74.0,
+   "besoin_sommeil": 540,
+   "statut_vfc": "BALANCED",
+   "vfc_bas": 63,
+   "vfc_haut": 102
   }
  },
  "activites": {
