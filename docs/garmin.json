@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-13",
+ "maj": "2026-12-14",
  "jours": {
   "2026-09-02": {
    "body_battery": 77,
@@ -2020,12 +2020,12 @@
    "vfc_haut": 102
   },
   "2026-12-13": {
-   "body_battery": 17,
+   "body_battery": 21,
    "body_battery_min": 5,
-   "bb_recharge": 12,
-   "bb_depense": 1,
-   "stress": 62,
-   "stress_eleve_min": 130,
+   "bb_recharge": 24,
+   "bb_depense": 24,
+   "stress": 50,
+   "stress_eleve_min": 145,
    "im_moderees": 0,
    "im_intenses": 0,
    "sommeil_profond": 75,
@@ -2039,6 +2039,27 @@
    "statut_vfc": "BALANCED",
    "vfc_bas": 63,
    "vfc_haut": 102
+  },
+  "2026-12-14": {
+   "body_battery": 74,
+   "body_battery_min": 5,
+   "bb_recharge": 69,
+   "bb_depense": 8,
+   "stress": 17,
+   "stress_eleve_min": 9,
+   "im_moderees": 0,
+   "im_intenses": 0,
+   "sommeil_profond": 92,
+   "sommeil_paradoxal": 57,
+   "sommeil_leger": 224,
+   "sommeil_eveil": 6,
+   "sommeil_duree": 373,
+   "respiration_nuit": 11.0,
+   "fc_nuit": 53.0,
+   "besoin_sommeil": 510,
+   "statut_vfc": "UNBALANCED",
+   "vfc_bas": 64,
+   "vfc_haut": 103
   }
  },
  "activites": {
@@ -2545,8 +2566,8 @@
  },
  "age_forme": {
   "age_forme": 18,
-  "date": "2026-12-12",
-  "jours_intenses": 1.8,
+  "date": "2026-12-14",
+  "jours_intenses": 2.0,
   "jours_intenses_cible": 3
  }
 }
