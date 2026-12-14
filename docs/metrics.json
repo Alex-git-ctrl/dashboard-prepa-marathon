@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-14T08:35:19",
+  "maj": "2026-12-14T22:30:01",
   "nb_activites": 10,
   "semaines": {
     "1": {
@@ -15304,7 +15304,7 @@
       "ctl": 4.6270175,
       "atl": 1.3675479,
       "ramp_rate": -0.83915854,
-      "pas": 2183,
+      "pas": 12627,
       "courbatures": null,
       "fatigue": null,
       "moral": null,
@@ -15476,7 +15476,7 @@
     "ctl": 4.6270175,
     "atl": 1.3675479,
     "ramp_rate": -0.83915854,
-    "pas": 2183,
+    "pas": 12627,
     "courbatures": null,
     "fatigue": null,
     "moral": null,
@@ -15713,7 +15713,7 @@
     "message": "Collecte Garmin à jour.",
     "nb_jours": 104,
     "derniere_date": "2026-12-14",
-    "nb_activites": 44,
+    "nb_activites": 45,
     "zones": {
       "bornes": [
         99,
@@ -18895,11 +18895,11 @@
         "fatigue_indice": 70
       },
       {
-        "pas": 2183,
+        "pas": 12627,
         "sommeil_h": 6.2,
         "sommeil_score": 78.0,
         "body_battery": 74,
-        "stress": 17,
+        "stress": 41,
         "fc_repos": 49,
         "hrv": 84.0,
         "respiration_nuit": 11.0,
@@ -18913,20 +18913,20 @@
         "besoin_sommeil": 510,
         "vfc_bas": 64,
         "vfc_haut": 103,
-        "im_moderees": 0,
-        "im_intenses": 0,
+        "im_moderees": 12,
+        "im_intenses": 24,
         "fc_nuit": 53.0,
         "statut_vfc": "UNBALANCED",
         "body_battery_min": 5,
-        "bb_recharge": 69,
-        "bb_depense": 8,
-        "stress_eleve_min": 9,
+        "bb_recharge": 70,
+        "bb_depense": 66,
+        "stress_eleve_min": 191,
         "date": "2026-12-14",
         "fatigue_indice": 27
       }
     ],
     "actuel": {
-      "pas": 2183,
+      "pas": 12627,
       "pas_date": "2026-12-14",
       "sommeil_h": 6.2,
       "sommeil_h_date": "2026-12-14",
@@ -18936,7 +18936,7 @@
       "body_battery_date": "2026-12-14",
       "fatigue_indice": 27,
       "fatigue_indice_date": "2026-12-14",
-      "stress": 17,
+      "stress": 41,
       "stress_date": "2026-12-14",
       "fc_repos": 49,
       "fc_repos_date": "2026-12-14",

@@ -2043,12 +2043,12 @@
   "2026-12-14": {
    "body_battery": 74,
    "body_battery_min": 5,
-   "bb_recharge": 69,
-   "bb_depense": 8,
-   "stress": 17,
-   "stress_eleve_min": 9,
-   "im_moderees": 0,
-   "im_intenses": 0,
+   "bb_recharge": 70,
+   "bb_depense": 66,
+   "stress": 41,
+   "stress_eleve_min": 191,
+   "im_moderees": 12,
+   "im_intenses": 24,
    "sommeil_profond": 92,
    "sommeil_paradoxal": 57,
    "sommeil_leger": 224,
@@ -2547,6 +2547,17 @@
    "im_intenses": 35,
    "swolf": 53.0,
    "longueurs": 50,
+   "record": false,
+   "bassin_m": 25
+  },
+  "25391931090": {
+   "te_aerobie": 2.700000047683716,
+   "te_anaerobie": 2.5999999046325684,
+   "te_label": "AEROBIC_BASE",
+   "im_moderees": 11,
+   "im_intenses": 20,
+   "swolf": 46.0,
+   "longueurs": 56,
    "record": false,
    "bassin_m": 25
   }
