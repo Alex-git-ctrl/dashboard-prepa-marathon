@@ -128,16 +128,12 @@
   "abrege": true
  },
  {
+  "quand": "2026-11-01T14:23:57",
   "verdict": "trop_tot",
   "confiance": "faible",
   "titre": "Arrêt toujours ouvert, sommeil en recul",
   "essentiel": "Quatrième semaine complète sans course sur 0 km prévu, et la dette de sommeil remonte à 3,4 h : rien de mesurable avant l'avis médical.",
-  "ou_tu_en_es": "Tu es à 0 km sur 0 prévu depuis la semaine 5, consigne tenue, rien de manqué. Depuis le 26 octobre, la dette de sommeil est repassée de 2,9 à 3,4 h et l'activité croisée est tombée de 100 à 36 minutes. La VFC reste à 69 ms contre 79,6 de moyenne, et la fatigue descend à 4,42.",
-  "viser_plus_haut": "Non, pas maintenant : la projection à 3h39 (5:11/km) vient du 10 km couru le 27 septembre, soit avant quatre semaines sans course. Pour trancher : avis médical, reprise menée à sa cible, puis un 10 km refait.",
-  "a_changer": "Priorité pas suivie : le 0 km tient, mais la dette de sommeil passe de 2,9 à 3,4 h. Deux semaines, une cible : dormir pour ramener cette dette sous 2 h, sans course avant l'avis médical.",
-  "quand": "2026-11-01T14:23:57",
-  "empreinte": "b235a8933de60cc8",
-  "source": "claude_conversation"
+  "abrege": true
  },
  {
   "verdict": "trop_tot",
@@ -221,6 +217,18 @@
   "a_changer": "Priorité suivie une troisième fois : la dette de sommeil passe de 6,3 à 6,0 h, dernière nuit à 7,5 h. Même cible sur deux semaines, sous 5 h, et pas de course avant l'avis médical.",
   "quand": "2026-12-12T14:36:32",
   "empreinte": "d56027b1d130d578",
+  "source": "claude_conversation"
+ },
+ {
+  "verdict": "trop_tot",
+  "confiance": "faible",
+  "titre": "Arrêt ouvert, sommeil et natation en recul",
+  "essentiel": "Aucune activité enregistrée depuis la natation du 3 décembre, soit douze jours, et la dette de sommeil remonte de 6,0 à 6,7 h.",
+  "ou_tu_en_es": "Onze semaines sans course depuis le 3 octobre, et c'est l'arrêt médical qui commande, pas un manque de sérieux. Depuis le bilan du 12 décembre, rien n'a bougé : semaines 14 et 15 à 0 minute d'activité, natation comprise. La VFC tient (76 ms contre 70,9 de moyenne), mais le sommeil tombe à 4,7 h.",
+  "viser_plus_haut": "Non, et la confiance est faible : le 3h39 projeté vient d'un 10 km couru le 27 septembre, avant onze semaines d'arrêt. Pour trancher, il faut l'avis médical, puis un 10 km refait après plusieurs semaines de course régulière.",
+  "a_changer": "Priorité décrochée pour la première fois : la dette de sommeil remonte de 6,0 à 6,7 h, dernière nuit à 4,7 h. Même cible sur deux semaines, sous 5 h, et pas de course avant l'avis médical.",
+  "quand": "2026-12-15T23:13:36",
+  "empreinte": "5aa4d8f5cd388b49",
   "source": "claude_conversation"
  }
 ]
