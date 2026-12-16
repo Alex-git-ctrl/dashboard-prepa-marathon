@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-16T01:07:04",
+  "maj": "2026-12-16T08:55:44",
   "nb_activites": 10,
   "semaines": {
     "1": {
@@ -15337,12 +15337,12 @@
     },
     {
       "date": "2026-12-16",
-      "hrv": null,
-      "fc_repos": null,
+      "hrv": 99.0,
+      "fc_repos": 43,
       "poids": null,
       "vo2max": null,
       "readiness": null,
-      "sommeil_score": null,
+      "sommeil_score": 84.0,
       "fc_sommeil": null,
       "spo2": null,
       "respiration": null,
@@ -15350,13 +15350,13 @@
       "ctl": 4.411847,
       "atl": 1.0276812,
       "ramp_rate": -0.80013466,
-      "pas": null,
+      "pas": 115,
       "courbatures": null,
       "fatigue": null,
       "moral": null,
       "douleur_niveau": null,
       "commentaire": null,
-      "sommeil_h": null
+      "sommeil_h": 7.3
     }
   ],
   "derives": [
@@ -15509,12 +15509,12 @@
     "vertical_ratio": 8.6
   },
   "actuel": {
-    "hrv": 76.0,
-    "fc_repos": 52,
+    "hrv": 99.0,
+    "fc_repos": 43,
     "poids": 81.0,
     "vo2max": 53.0,
     "readiness": null,
-    "sommeil_score": 54.0,
+    "sommeil_score": 84.0,
     "fc_sommeil": null,
     "spo2": 98.0,
     "respiration": null,
@@ -15522,24 +15522,24 @@
     "ctl": 4.411847,
     "atl": 1.0276812,
     "ramp_rate": -0.80013466,
-    "pas": 11774,
+    "pas": 115,
     "courbatures": null,
     "fatigue": null,
     "moral": null,
     "douleur_niveau": null,
     "commentaire": null,
-    "sommeil_h": 4.7,
+    "sommeil_h": 7.3,
     "derive_pct": 4.6,
     "efficacite": 2.12,
     "cadence": 79.4
   },
   "couverture": {
-    "hrv": 100,
-    "fc_repos": 104,
+    "hrv": 101,
+    "fc_repos": 105,
     "poids": 2,
     "vo2max": 8,
     "readiness": 0,
-    "sommeil_score": 98,
+    "sommeil_score": 99,
     "fc_sommeil": 0,
     "spo2": 1,
     "respiration": 0,
@@ -15547,7 +15547,7 @@
     "ctl": 106,
     "atl": 106,
     "ramp_rate": 99,
-    "pas": 104,
+    "pas": 105,
     "courbatures": 0,
     "fatigue": 0,
     "moral": 0,
@@ -15565,12 +15565,12 @@
     "Anaerobic"
   ],
   "dates": {
-    "hrv": "2026-12-15",
-    "fc_repos": "2026-12-15",
+    "hrv": "2026-12-16",
+    "fc_repos": "2026-12-16",
     "poids": "2026-10-22",
     "vo2max": "2026-09-27",
     "readiness": null,
-    "sommeil_score": "2026-12-15",
+    "sommeil_score": "2026-12-16",
     "fc_sommeil": null,
     "spo2": "2026-09-04",
     "respiration": null,
@@ -15578,13 +15578,13 @@
     "ctl": "2026-12-16",
     "atl": "2026-12-16",
     "ramp_rate": "2026-12-16",
-    "pas": "2026-12-15",
+    "pas": "2026-12-16",
     "courbatures": null,
     "fatigue": null,
     "moral": null,
     "douleur_niveau": null,
     "commentaire": null,
-    "sommeil_h": "2026-12-15",
+    "sommeil_h": "2026-12-16",
     "derive_pct": "2026-09-29",
     "efficacite": "2026-10-03",
     "cadence": "2026-10-03",
@@ -15757,8 +15757,8 @@
   "garmin": {
     "etat": "ok",
     "message": "Collecte Garmin à jour.",
-    "nb_jours": 105,
-    "derniere_date": "2026-12-15",
+    "nb_jours": 106,
+    "derniere_date": "2026-12-16",
     "nb_activites": 45,
     "zones": {
       "bornes": [
@@ -15775,7 +15775,7 @@
     },
     "age_forme": {
       "age_forme": 18,
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "jours_intenses": 2.1,
       "jours_intenses_cible": 3
     }
@@ -19001,55 +19001,55 @@
         "fatigue_indice": 45
       },
       {
-        "pas": null,
-        "sommeil_h": null,
-        "sommeil_score": null,
-        "body_battery": null,
-        "stress": null,
-        "fc_repos": null,
-        "hrv": null,
-        "respiration_nuit": null,
+        "pas": 115,
+        "sommeil_h": 7.3,
+        "sommeil_score": 84.0,
+        "body_battery": 83,
+        "stress": 11,
+        "fc_repos": 43,
+        "hrv": 99.0,
+        "respiration_nuit": 13.0,
         "poids": null,
         "spo2": null,
-        "sommeil_profond": null,
-        "sommeil_paradoxal": null,
-        "sommeil_leger": null,
-        "sommeil_eveil": null,
-        "sommeil_duree": null,
-        "besoin_sommeil": null,
-        "vfc_bas": null,
-        "vfc_haut": null,
-        "im_moderees": null,
-        "im_intenses": null,
-        "fc_nuit": null,
-        "statut_vfc": null,
-        "body_battery_min": null,
-        "bb_recharge": null,
-        "bb_depense": null,
+        "sommeil_profond": 60,
+        "sommeil_paradoxal": 71,
+        "sommeil_leger": 308,
+        "sommeil_eveil": 6,
+        "sommeil_duree": 439,
+        "besoin_sommeil": 540,
+        "vfc_bas": 64,
+        "vfc_haut": 102,
+        "im_moderees": 0,
+        "im_intenses": 0,
+        "fc_nuit": 52.0,
+        "statut_vfc": "UNBALANCED",
+        "body_battery_min": 5,
+        "bb_recharge": 78,
+        "bb_depense": 0,
         "stress_eleve_min": null,
         "date": "2026-12-16",
-        "fatigue_indice": null
+        "fatigue_indice": 22
       }
     ],
     "actuel": {
-      "pas": 11774,
-      "pas_date": "2026-12-15",
-      "sommeil_h": 4.7,
-      "sommeil_h_date": "2026-12-15",
-      "sommeil_score": 54.0,
-      "sommeil_score_date": "2026-12-15",
-      "body_battery": 38,
-      "body_battery_date": "2026-12-15",
-      "fatigue_indice": 45,
-      "fatigue_indice_date": "2026-12-15",
-      "stress": 40,
-      "stress_date": "2026-12-15",
-      "fc_repos": 52,
-      "fc_repos_date": "2026-12-15",
-      "hrv": 76.0,
-      "hrv_date": "2026-12-15",
-      "respiration_nuit": 12.0,
-      "respiration_nuit_date": "2026-12-15",
+      "pas": 115,
+      "pas_date": "2026-12-16",
+      "sommeil_h": 7.3,
+      "sommeil_h_date": "2026-12-16",
+      "sommeil_score": 84.0,
+      "sommeil_score_date": "2026-12-16",
+      "body_battery": 83,
+      "body_battery_date": "2026-12-16",
+      "fatigue_indice": 22,
+      "fatigue_indice_date": "2026-12-16",
+      "stress": 11,
+      "stress_date": "2026-12-16",
+      "fc_repos": 43,
+      "fc_repos_date": "2026-12-16",
+      "hrv": 99.0,
+      "hrv_date": "2026-12-16",
+      "respiration_nuit": 13.0,
+      "respiration_nuit_date": "2026-12-16",
       "poids": 81.0,
       "poids_date": "2026-10-22",
       "spo2": 98.0,
@@ -19305,25 +19305,25 @@
       "base_km": 18.3
     },
     "cout": {
-      "indice": 62,
-      "niveau": "eleve",
+      "indice": 38,
+      "niveau": "normal",
       "composantes": [
         {
           "nom": "Variabilité cardiaque",
-          "valeur": "-14 %",
-          "points": 22,
+          "valeur": "-7 %",
+          "points": 10,
           "max": 30
         },
         {
           "nom": "FC de repos",
-          "valeur": "+1 bpm",
-          "points": 3,
+          "valeur": "-1 bpm",
+          "points": 0,
           "max": 20
         },
         {
           "nom": "Dette de sommeil",
-          "valeur": "7,0 h sur la semaine",
-          "points": 15,
+          "valeur": "6,7 h sur la semaine",
+          "points": 14,
           "max": 15
         }
       ]
@@ -19336,7 +19336,7 @@
       "au_plus_tot": "2026-11-08",
       "consigne": "Pas de course jusqu'à l'avis médical. Natation, vélo à assistance électrique et renforcement autorisés, sans douleur à la cheville.",
       "observance": "moyenne",
-      "cout": "eleve"
+      "cout": "normal"
     },
     "semaines_ajustees": [
       {
@@ -22552,12 +22552,6 @@
     "source": "claude_conversation"
   },
   "alertes": [
-    {
-      "niveau": "attention",
-      "titre": "Variabilité cardiaque en baisse",
-      "detail": "Moyenne sur 7 jours à 64 ms, contre 71 ms de référence.",
-      "quoi_faire": "Surveille le sommeil et allège la prochaine séance de qualité si la baisse se poursuit."
-    },
     {
       "niveau": "info",
       "titre": "Arrêt médical",
