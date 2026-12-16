@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-15",
+ "maj": "2026-12-16",
  "jours": {
   "2026-09-02": {
    "body_battery": 77,
@@ -2066,8 +2066,8 @@
    "body_battery_min": 5,
    "bb_recharge": 35,
    "bb_depense": 35,
-   "stress": 39,
-   "stress_eleve_min": 87,
+   "stress": 40,
+   "stress_eleve_min": 93,
    "im_moderees": 0,
    "im_intenses": 0,
    "sommeil_profond": 59,
