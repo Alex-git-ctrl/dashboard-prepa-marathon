@@ -2086,10 +2086,11 @@
    "body_battery": 83,
    "body_battery_min": 5,
    "bb_recharge": 78,
-   "bb_depense": 0,
-   "stress": 11,
-   "im_moderees": 0,
-   "im_intenses": 0,
+   "bb_depense": 44,
+   "stress": 26,
+   "stress_eleve_min": 72,
+   "im_moderees": 15,
+   "im_intenses": 13,
    "sommeil_profond": 60,
    "sommeil_paradoxal": 71,
    "sommeil_leger": 308,
@@ -2599,6 +2600,17 @@
    "im_intenses": 20,
    "swolf": 46.0,
    "longueurs": 56,
+   "record": false,
+   "bassin_m": 25
+  },
+  "25414089605": {
+   "te_aerobie": 1.2999999523162842,
+   "te_anaerobie": 0.10000000149011612,
+   "te_label": "RECOVERY",
+   "im_moderees": 14,
+   "im_intenses": 10,
+   "swolf": 42.0,
+   "longueurs": 62,
    "record": false,
    "bassin_m": 25
   }
