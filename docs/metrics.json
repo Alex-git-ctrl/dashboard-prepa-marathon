@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-18T11:15:40",
+  "maj": "2026-12-18T22:46:26",
   "nb_activites": 10,
   "semaines": {
     "1": {
@@ -15396,7 +15396,7 @@
       "ctl": 4.206683,
       "atl": 0.7722791,
       "ramp_rate": -0.7629256,
-      "pas": 129,
+      "pas": 2518,
       "courbatures": null,
       "fatigue": null,
       "moral": null,
@@ -15568,7 +15568,7 @@
     "ctl": 4.206683,
     "atl": 0.7722791,
     "ramp_rate": -0.7629256,
-    "pas": 129,
+    "pas": 2518,
     "courbatures": null,
     "fatigue": null,
     "moral": null,
@@ -19107,11 +19107,11 @@
         "fatigue_indice": 43
       },
       {
-        "pas": 129,
+        "pas": 2518,
         "sommeil_h": 6.6,
         "sommeil_score": 69.0,
         "body_battery": 77,
-        "stress": 13,
+        "stress": 17,
         "fc_repos": 46,
         "hrv": 93.0,
         "respiration_nuit": 13.0,
@@ -19131,14 +19131,14 @@
         "statut_vfc": "BALANCED",
         "body_battery_min": 5,
         "bb_recharge": 72,
-        "bb_depense": 2,
+        "bb_depense": 19,
         "stress_eleve_min": 2,
         "date": "2026-12-18",
         "fatigue_indice": 22
       }
     ],
     "actuel": {
-      "pas": 129,
+      "pas": 2518,
       "pas_date": "2026-12-18",
       "sommeil_h": 6.6,
       "sommeil_h_date": "2026-12-18",
@@ -19148,7 +19148,7 @@
       "body_battery_date": "2026-12-18",
       "fatigue_indice": 22,
       "fatigue_indice_date": "2026-12-18",
-      "stress": 13,
+      "stress": 17,
       "stress_date": "2026-12-18",
       "fc_repos": 46,
       "fc_repos_date": "2026-12-18",
