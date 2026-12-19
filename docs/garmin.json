@@ -2146,8 +2146,14 @@
    "vfc_haut": 100
   },
   "2026-12-19": {
-   "im_moderees": 0,
-   "im_intenses": 0,
+   "body_battery": 79,
+   "body_battery_min": 5,
+   "bb_recharge": 0,
+   "bb_depense": 74,
+   "stress": 74,
+   "stress_eleve_min": 433,
+   "im_moderees": 1,
+   "im_intenses": 1,
    "statut_vfc": "BALANCED",
    "vfc_bas": 63,
    "vfc_haut": 100
@@ -2679,7 +2685,7 @@
  },
  "age_forme": {
   "age_forme": 18,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "jours_intenses": 2.0,
   "jours_intenses_cible": 3
  }
