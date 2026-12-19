@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-18T22:46:26",
+  "maj": "2026-12-19T10:44:13",
   "nb_activites": 10,
   "semaines": {
     "1": {
@@ -15396,13 +15396,36 @@
       "ctl": 4.206683,
       "atl": 0.7722791,
       "ramp_rate": -0.7629256,
-      "pas": 2518,
+      "pas": 7468,
       "courbatures": null,
       "fatigue": null,
       "moral": null,
       "douleur_niveau": null,
       "commentaire": null,
       "sommeil_h": 6.6
+    },
+    {
+      "date": "2026-12-19",
+      "hrv": null,
+      "fc_repos": null,
+      "poids": null,
+      "vo2max": null,
+      "readiness": null,
+      "sommeil_score": null,
+      "fc_sommeil": null,
+      "spo2": null,
+      "respiration": null,
+      "masse_grasse": null,
+      "ctl": 4.107707,
+      "atl": 0.6694717,
+      "ramp_rate": -0.7449751,
+      "pas": null,
+      "courbatures": null,
+      "fatigue": null,
+      "moral": null,
+      "douleur_niveau": null,
+      "commentaire": null,
+      "sommeil_h": null
     }
   ],
   "derives": [
@@ -15565,10 +15588,10 @@
     "spo2": 98.0,
     "respiration": null,
     "masse_grasse": null,
-    "ctl": 4.206683,
-    "atl": 0.7722791,
-    "ramp_rate": -0.7629256,
-    "pas": 2518,
+    "ctl": 4.107707,
+    "atl": 0.6694717,
+    "ramp_rate": -0.7449751,
+    "pas": 7468,
     "courbatures": null,
     "fatigue": null,
     "moral": null,
@@ -15590,9 +15613,9 @@
     "spo2": 1,
     "respiration": 0,
     "masse_grasse": 0,
-    "ctl": 108,
-    "atl": 108,
-    "ramp_rate": 101,
+    "ctl": 109,
+    "atl": 109,
+    "ramp_rate": 102,
     "pas": 107,
     "courbatures": 0,
     "fatigue": 0,
@@ -15600,7 +15623,7 @@
     "douleur_niveau": 0,
     "commentaire": 0
   },
-  "jours_wellness": 108,
+  "jours_wellness": 109,
   "zones_noms": [
     "Recovery",
     "Aerobic",
@@ -15621,9 +15644,9 @@
     "spo2": "2026-09-04",
     "respiration": null,
     "masse_grasse": null,
-    "ctl": "2026-12-18",
-    "atl": "2026-12-18",
-    "ramp_rate": "2026-12-18",
+    "ctl": "2026-12-19",
+    "atl": "2026-12-19",
+    "ramp_rate": "2026-12-19",
     "pas": "2026-12-18",
     "courbatures": null,
     "fatigue": null,
@@ -15636,7 +15659,7 @@
     "cadence": "2026-10-03",
     "volume": "2026-10-03"
   },
-  "derniere_donnee": "2026-12-18",
+  "derniere_donnee": "2026-12-19",
   "derniere_seance": "2026-10-03",
   "journal": [
     {
@@ -15803,8 +15826,8 @@
   "garmin": {
     "etat": "ok",
     "message": "Collecte Garmin à jour.",
-    "nb_jours": 108,
-    "derniere_date": "2026-12-18",
+    "nb_jours": 109,
+    "derniere_date": "2026-12-19",
     "nb_activites": 46,
     "zones": {
       "bornes": [
@@ -19107,11 +19130,11 @@
         "fatigue_indice": 43
       },
       {
-        "pas": 2518,
+        "pas": 7468,
         "sommeil_h": 6.6,
         "sommeil_score": 69.0,
         "body_battery": 77,
-        "stress": 17,
+        "stress": 28,
         "fc_repos": 46,
         "hrv": 93.0,
         "respiration_nuit": 13.0,
@@ -19131,14 +19154,44 @@
         "statut_vfc": "BALANCED",
         "body_battery_min": 5,
         "bb_recharge": 72,
-        "bb_depense": 19,
-        "stress_eleve_min": 2,
+        "bb_depense": 53,
+        "stress_eleve_min": 25,
         "date": "2026-12-18",
         "fatigue_indice": 22
+      },
+      {
+        "pas": null,
+        "sommeil_h": null,
+        "sommeil_score": null,
+        "body_battery": null,
+        "stress": null,
+        "fc_repos": null,
+        "hrv": null,
+        "respiration_nuit": null,
+        "poids": null,
+        "spo2": null,
+        "sommeil_profond": null,
+        "sommeil_paradoxal": null,
+        "sommeil_leger": null,
+        "sommeil_eveil": null,
+        "sommeil_duree": null,
+        "besoin_sommeil": null,
+        "vfc_bas": 63,
+        "vfc_haut": 100,
+        "im_moderees": 0,
+        "im_intenses": 0,
+        "fc_nuit": null,
+        "statut_vfc": "BALANCED",
+        "body_battery_min": null,
+        "bb_recharge": null,
+        "bb_depense": null,
+        "stress_eleve_min": null,
+        "date": "2026-12-19",
+        "fatigue_indice": null
       }
     ],
     "actuel": {
-      "pas": 2518,
+      "pas": 7468,
       "pas_date": "2026-12-18",
       "sommeil_h": 6.6,
       "sommeil_h_date": "2026-12-18",
@@ -19148,7 +19201,7 @@
       "body_battery_date": "2026-12-18",
       "fatigue_indice": 22,
       "fatigue_indice_date": "2026-12-18",
-      "stress": 17,
+      "stress": 28,
       "stress_date": "2026-12-18",
       "fc_repos": 46,
       "fc_repos_date": "2026-12-18",
@@ -19411,24 +19464,24 @@
       "base_km": 18.3
     },
     "cout": {
-      "indice": 21,
+      "indice": 22,
       "niveau": "faible",
       "composantes": [
         {
           "nom": "Variabilité cardiaque",
-          "valeur": "+3 %",
+          "valeur": "+8 %",
           "points": 0,
           "max": 30
         },
         {
           "nom": "FC de repos",
-          "valeur": "-2 bpm",
+          "valeur": "-3 bpm",
           "points": 0,
           "max": 20
         },
         {
           "nom": "Dette de sommeil",
-          "valeur": "6,3 h sur la semaine",
+          "valeur": "6,6 h sur la semaine",
           "points": 14,
           "max": 15
         }

@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-18",
+ "maj": "2026-12-19",
  "jours": {
   "2026-09-02": {
    "body_battery": 77,
@@ -2128,9 +2128,9 @@
    "body_battery": 77,
    "body_battery_min": 5,
    "bb_recharge": 72,
-   "bb_depense": 19,
-   "stress": 17,
-   "stress_eleve_min": 2,
+   "bb_depense": 53,
+   "stress": 28,
+   "stress_eleve_min": 25,
    "im_moderees": 0,
    "im_intenses": 0,
    "sommeil_profond": 61,
@@ -2141,6 +2141,13 @@
    "respiration_nuit": 13.0,
    "fc_nuit": 53.0,
    "besoin_sommeil": 520,
+   "statut_vfc": "BALANCED",
+   "vfc_bas": 63,
+   "vfc_haut": 100
+  },
+  "2026-12-19": {
+   "im_moderees": 0,
+   "im_intenses": 0,
    "statut_vfc": "BALANCED",
    "vfc_bas": 63,
    "vfc_haut": 100
