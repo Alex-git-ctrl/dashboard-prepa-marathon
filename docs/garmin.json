@@ -2159,11 +2159,11 @@
    "vfc_haut": 100
   },
   "2026-12-20": {
-   "body_battery": 5,
+   "body_battery": 27,
    "body_battery_min": 5,
-   "bb_recharge": 0,
+   "bb_recharge": 22,
    "bb_depense": 0,
-   "stress": 60,
+   "stress": 37,
    "stress_eleve_min": 10,
    "im_moderees": 0,
    "im_intenses": 0
