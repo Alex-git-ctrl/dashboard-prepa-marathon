@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-19",
+ "maj": "2026-12-20",
  "jours": {
   "2026-09-02": {
    "body_battery": 77,
@@ -2157,6 +2157,16 @@
    "statut_vfc": "BALANCED",
    "vfc_bas": 63,
    "vfc_haut": 100
+  },
+  "2026-12-20": {
+   "body_battery": 5,
+   "body_battery_min": 5,
+   "bb_recharge": 0,
+   "bb_depense": 0,
+   "stress": 60,
+   "stress_eleve_min": 10,
+   "im_moderees": 0,
+   "im_intenses": 0
   }
  },
  "activites": {
