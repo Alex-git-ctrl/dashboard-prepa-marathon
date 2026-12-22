@@ -2202,13 +2202,13 @@
   },
   "2026-12-22": {
    "body_battery": 78,
-   "body_battery_min": 27,
-   "bb_recharge": 51,
-   "bb_depense": 27,
-   "stress": 29,
-   "stress_eleve_min": 14,
-   "im_moderees": 0,
-   "im_intenses": 0,
+   "body_battery_min": 7,
+   "bb_recharge": 52,
+   "bb_depense": 78,
+   "stress": 45,
+   "stress_eleve_min": 162,
+   "im_moderees": 4,
+   "im_intenses": 15,
    "sommeil_profond": 56,
    "sommeil_paradoxal": 29,
    "sommeil_leger": 251,
@@ -2738,6 +2738,8 @@
    "te_label": "RECOVERY",
    "bb": -2,
    "eau_ml": 205.0,
+   "im_moderees": 4,
+   "im_intenses": 9,
    "meilleur_1000": 400.125,
    "meilleur_1609": 951.8419799804688,
    "record": false
@@ -2758,7 +2760,7 @@
  },
  "age_forme": {
   "age_forme": 18,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "jours_intenses": 2.0,
   "jours_intenses_cible": 3
  }

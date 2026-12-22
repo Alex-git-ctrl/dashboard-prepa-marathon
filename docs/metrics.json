@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-22T12:39:38",
+  "maj": "2026-12-22T23:49:37",
   "nb_activites": 10,
   "semaines": {
     "1": {
@@ -15488,7 +15488,7 @@
       "ctl": 3.5401673,
       "atl": 0.26854676,
       "ramp_rate": -0.64204645,
-      "pas": 2896,
+      "pas": 13320,
       "courbatures": null,
       "fatigue": null,
       "moral": null,
@@ -15660,7 +15660,7 @@
     "ctl": 3.5401673,
     "atl": 0.26854676,
     "ramp_rate": -0.64204645,
-    "pas": 2896,
+    "pas": 13320,
     "courbatures": null,
     "fatigue": null,
     "moral": null,
@@ -15913,7 +15913,7 @@
     },
     "age_forme": {
       "age_forme": 18,
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "jours_intenses": 2.0,
       "jours_intenses_cible": 3
     }
@@ -19319,11 +19319,11 @@
         "fatigue_indice": 29
       },
       {
-        "pas": 2896,
+        "pas": 13320,
         "sommeil_h": 5.6,
         "sommeil_score": 64.0,
         "body_battery": 78,
-        "stress": 29,
+        "stress": 45,
         "fc_repos": 49,
         "hrv": 82.0,
         "respiration_nuit": 12.0,
@@ -19337,20 +19337,20 @@
         "besoin_sommeil": 480,
         "vfc_bas": 61,
         "vfc_haut": 101,
-        "im_moderees": 0,
-        "im_intenses": 0,
+        "im_moderees": 4,
+        "im_intenses": 15,
         "fc_nuit": 55.0,
         "statut_vfc": "BALANCED",
-        "body_battery_min": 27,
-        "bb_recharge": 51,
-        "bb_depense": 27,
-        "stress_eleve_min": 14,
+        "body_battery_min": 7,
+        "bb_recharge": 52,
+        "bb_depense": 78,
+        "stress_eleve_min": 162,
         "date": "2026-12-22",
         "fatigue_indice": 39
       }
     ],
     "actuel": {
-      "pas": 2896,
+      "pas": 13320,
       "pas_date": "2026-12-22",
       "sommeil_h": 5.6,
       "sommeil_h_date": "2026-12-22",
@@ -19360,7 +19360,7 @@
       "body_battery_date": "2026-12-22",
       "fatigue_indice": 39,
       "fatigue_indice_date": "2026-12-22",
-      "stress": 29,
+      "stress": 45,
       "stress_date": "2026-12-22",
       "fc_repos": 49,
       "fc_repos_date": "2026-12-22",
