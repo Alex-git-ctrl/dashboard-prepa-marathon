@@ -2199,6 +2199,27 @@
    "statut_vfc": "BALANCED",
    "vfc_bas": 61,
    "vfc_haut": 102
+  },
+  "2026-12-22": {
+   "body_battery": 78,
+   "body_battery_min": 27,
+   "bb_recharge": 51,
+   "bb_depense": 27,
+   "stress": 29,
+   "stress_eleve_min": 14,
+   "im_moderees": 0,
+   "im_intenses": 0,
+   "sommeil_profond": 56,
+   "sommeil_paradoxal": 29,
+   "sommeil_leger": 251,
+   "sommeil_eveil": 28,
+   "sommeil_duree": 336,
+   "respiration_nuit": 12.0,
+   "fc_nuit": 55.0,
+   "besoin_sommeil": 480,
+   "statut_vfc": "BALANCED",
+   "vfc_bas": 61,
+   "vfc_haut": 101
   }
  },
  "activites": {
@@ -2710,6 +2731,16 @@
    "longueurs": 62,
    "record": false,
    "bassin_m": 25
+  },
+  "25472079214": {
+   "te_aerobie": 1.5,
+   "te_anaerobie": 0.0,
+   "te_label": "RECOVERY",
+   "bb": -2,
+   "eau_ml": 205.0,
+   "meilleur_1000": 400.125,
+   "meilleur_1609": 951.8419799804688,
+   "record": false
   }
  },
  "zones": {
