@@ -136,16 +136,12 @@
   "abrege": true
  },
  {
+  "quand": "2026-11-02T23:14:26",
   "verdict": "trop_tot",
   "confiance": "faible",
   "titre": "Arrêt médical ouvert, cinq semaines sans course",
   "essentiel": "Cinq semaines sans course depuis le 3 octobre, dette de sommeil bloquée à 3,4 h : rien de mesurable avant l'avis médical.",
-  "ou_tu_en_es": "Depuis le bilan d'hier, aucun chiffre n'a bougé : consigne tenue à 0 km. Ce n'est pas une période inactive, avec 564 minutes de natation et vélo sur les cinq semaines d'arrêt. FC de repos à 43 contre 48,2 de moyenne, fatigue à -0,59 par semaine, mais la VFC perd 4,18 ms par semaine.",
-  "viser_plus_haut": "Non, pas maintenant : la projection 3h39 sort d'un 10 km couru le 27 septembre, soit 36 jours sans course derrière. Pour trancher, il faut l'avis médical, quatre semaines de reprise tenues, puis un 10 km ou semi de contrôle.",
-  "a_changer": "Priorité non suivie : la dette de sommeil reste à 3,4 h, nuits à 6,8 h de moyenne. Même cible pour les deux semaines, la ramener sous 2 h, et aucune course avant l'avis médical (le 8 novembre est un plancher).",
-  "quand": "2026-11-02T23:14:26",
-  "empreinte": "e46f3e442ffbe0f1",
-  "source": "claude_conversation"
+  "abrege": true
  },
  {
   "verdict": "trop_tot",
@@ -229,6 +225,18 @@
   "a_changer": "Priorité décrochée pour la première fois : la dette de sommeil remonte de 6,0 à 6,7 h, dernière nuit à 4,7 h. Même cible sur deux semaines, sous 5 h, et pas de course avant l'avis médical.",
   "quand": "2026-12-15T23:13:36",
   "empreinte": "5aa4d8f5cd388b49",
+  "source": "claude_conversation"
+ },
+ {
+  "verdict": "trop_tot",
+  "confiance": "faible",
+  "titre": "Arrêt toujours ouvert, trois semaines sans activité",
+  "essentiel": "Aucune activité depuis la natation du 3 décembre, soit 23 jours, et l'arrêt reste sans date de fin à 78 jours de Barcelone.",
+  "ou_tu_en_es": "Onze semaines terminées à 0 km depuis le 3 octobre, et les semaines 14 à 16 affichent 0 minute d'autre sport, contre 213 en semaine 6. Depuis le dernier bilan, la dette de sommeil redescend de 6,7 à 6,0 h. Forme de fond à 3,07 et fatigue à 0,1 : c'est du repos, pas de la forme gagnée.",
+  "viser_plus_haut": "Non : avec 0 km depuis trois mois, la confiance est faible et la projection 3h39 vient d'un 10 km du 27 septembre. Pour trancher il faudra l'avis médical, six semaines courues, puis un test chronométré.",
+  "a_changer": "Priorité reprise en main : la dette de sommeil repasse de 6,7 à 6,0 h. Nouvelle priorité sur deux semaines, relancer les deux natations hebdomadaires autorisées (zéro minute depuis le 3 décembre), et toujours pas de course avant l'avis médical.",
+  "quand": "2026-12-26T15:02:23",
+  "empreinte": "6727fd66e52ef670",
   "source": "claude_conversation"
  }
 ]
