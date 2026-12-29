@@ -144,16 +144,12 @@
   "abrege": true
  },
  {
+  "quand": "2026-11-09T23:34:01",
   "verdict": "trop_tot",
   "confiance": "faible",
   "titre": "Arrêt ouvert, six semaines sans course",
   "essentiel": "Sixième semaine sans course depuis le 3 octobre, et les 100 minutes hebdomadaires de natation et vélo sont tombées à zéro.",
-  "ou_tu_en_es": "Semaines 4 à 11 en pause, 0 km prévu : rien de manqué. Depuis le bilan du 2 novembre, le vrai changement est ailleurs : 0 minute d'autre sport en semaines 9 et 10, contre 213 en semaine 6. Les pentes suivent : forme de fond à 4,93 contre 6,07 de moyenne, FC de repos à 52.",
-  "viser_plus_haut": "Non, pas maintenant : la projection à 3h39 (5:11/km) repose sur un 10 km du 27 septembre, soit une forme vieille de six semaines. Confiance faible : il faudrait l'avis médical, une reprise menée à terme, puis un 10 km rechronométré.",
-  "a_changer": "Priorité toujours pas suivie : la dette de sommeil reste à 3,4 h, troisième bilan de suite. Cible unique sur deux semaines : décrocher l'avis médical, le plancher du 8 novembre étant passé, et aucune course avant lui.",
-  "quand": "2026-11-09T23:34:01",
-  "empreinte": "ff8cfbb44bece7be",
-  "source": "claude_conversation"
+  "abrege": true
  },
  {
   "verdict": "trop_tot",
@@ -237,6 +233,18 @@
   "a_changer": "Priorité reprise en main : la dette de sommeil repasse de 6,7 à 6,0 h. Nouvelle priorité sur deux semaines, relancer les deux natations hebdomadaires autorisées (zéro minute depuis le 3 décembre), et toujours pas de course avant l'avis médical.",
   "quand": "2026-12-26T15:02:23",
   "empreinte": "6727fd66e52ef670",
+  "source": "claude_conversation"
+ },
+ {
+  "verdict": "trop_tot",
+  "confiance": "faible",
+  "titre": "Arrêt toujours ouvert, aucune activité relancée",
+  "essentiel": "Vingt-six jours sans la moindre activité enregistrée, et l'arrêt médical court toujours sans date de fin à 75 jours de Barcelone.",
+  "ou_tu_en_es": "Douze semaines terminées à 0 km depuis le 3 octobre, et zéro minute d'autre sport depuis la semaine 14. Rien n'a bougé depuis le bilan du 26 décembre : la natation reste à l'arrêt depuis le 3 décembre. La récupération est au vert (FC de repos 46, VFC 95 contre 78,3 en moyenne), mais c'est du repos, pas de la forme.",
+  "viser_plus_haut": "Non : la projection 3h39 à 5:11 repose sur un 10 km couru le 27 septembre, vieux de 93 jours. Pour trancher, il faudrait l'avis médical, une reprise tenue sur ses cibles, puis un nouveau test de calibration.",
+  "a_changer": "Priorité non suivie : toujours zéro minute de natation depuis le 3 décembre, soit 26 jours. On la reconduit telle quelle sur deux semaines, deux séances autorisées sans douleur, et pas de course avant l'avis médical.",
+  "quand": "2026-12-29T12:14:55",
+  "empreinte": "24e5058f72148056",
   "source": "claude_conversation"
  }
 ]
