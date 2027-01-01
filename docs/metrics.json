@@ -1,5 +1,5 @@
 {
-  "maj": "2027-01-01T00:33:08",
+  "maj": "2027-01-01T13:37:19",
   "nb_activites": 10,
   "semaines": {
     "1": {
@@ -15695,7 +15695,7 @@
       "ctl": 3.0868487,
       "atl": 0.120566696,
       "ramp_rate": -0.55983186,
-      "pas": 5635,
+      "pas": 6010,
       "courbatures": null,
       "fatigue": null,
       "moral": null,
@@ -15890,7 +15890,7 @@
     "ctl": 3.0142205,
     "atl": 0.1045166,
     "ramp_rate": -0.54665995,
-    "pas": 5635,
+    "pas": 6010,
     "courbatures": null,
     "fatigue": null,
     "moral": null,
@@ -16125,8 +16125,8 @@
   "garmin": {
     "etat": "ok",
     "message": "Collecte Garmin à jour.",
-    "nb_jours": 121,
-    "derniere_date": "2026-12-31",
+    "nb_jours": 122,
+    "derniere_date": "2027-01-01",
     "nb_activites": 49,
     "zones": {
       "bornes": [
@@ -19819,11 +19819,11 @@
         "fatigue_indice": 56
       },
       {
-        "pas": 5635,
+        "pas": 6010,
         "sommeil_h": 8.1,
         "sommeil_score": 68.0,
         "body_battery": 56,
-        "stress": 37,
+        "stress": 38,
         "fc_repos": 51,
         "hrv": 63.0,
         "respiration_nuit": 12.0,
@@ -19843,8 +19843,8 @@
         "statut_vfc": "BALANCED",
         "body_battery_min": 5,
         "bb_recharge": 51,
-        "bb_depense": 33,
-        "stress_eleve_min": 94,
+        "bb_depense": 37,
+        "stress_eleve_min": 96,
         "date": "2026-12-31",
         "fatigue_indice": 70
       },
@@ -19865,12 +19865,12 @@
         "sommeil_eveil": null,
         "sommeil_duree": null,
         "besoin_sommeil": null,
-        "vfc_bas": null,
-        "vfc_haut": null,
-        "im_moderees": null,
-        "im_intenses": null,
+        "vfc_bas": 62,
+        "vfc_haut": 101,
+        "im_moderees": 0,
+        "im_intenses": 0,
         "fc_nuit": null,
-        "statut_vfc": null,
+        "statut_vfc": "BALANCED",
         "body_battery_min": null,
         "bb_recharge": null,
         "bb_depense": null,
@@ -19880,7 +19880,7 @@
       }
     ],
     "actuel": {
-      "pas": 5635,
+      "pas": 6010,
       "pas_date": "2026-12-31",
       "sommeil_h": 8.1,
       "sommeil_h_date": "2026-12-31",
@@ -19890,7 +19890,7 @@
       "body_battery_date": "2026-12-31",
       "fatigue_indice": 70,
       "fatigue_indice_date": "2026-12-31",
-      "stress": 37,
+      "stress": 38,
       "stress_date": "2026-12-31",
       "fc_repos": 51,
       "fc_repos_date": "2026-12-31",

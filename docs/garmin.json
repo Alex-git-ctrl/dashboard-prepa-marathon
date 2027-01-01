@@ -2393,9 +2393,9 @@
    "body_battery": 56,
    "body_battery_min": 5,
    "bb_recharge": 51,
-   "bb_depense": 33,
-   "stress": 37,
-   "stress_eleve_min": 94,
+   "bb_depense": 37,
+   "stress": 38,
+   "stress_eleve_min": 96,
    "im_moderees": 0,
    "im_intenses": 0,
    "sommeil_profond": 59,
@@ -2406,6 +2406,13 @@
    "respiration_nuit": 12.0,
    "fc_nuit": 58.0,
    "besoin_sommeil": 540,
+   "statut_vfc": "BALANCED",
+   "vfc_bas": 62,
+   "vfc_haut": 101
+  },
+  "2027-01-01": {
+   "im_moderees": 0,
+   "im_intenses": 0,
    "statut_vfc": "BALANCED",
    "vfc_bas": 62,
    "vfc_haut": 101
