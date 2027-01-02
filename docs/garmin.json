@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2027-01-01",
+ "maj": "2027-01-02",
  "jours": {
   "2026-09-02": {
    "body_battery": 77,
@@ -2411,11 +2411,27 @@
    "vfc_haut": 101
   },
   "2027-01-01": {
+   "body_battery": 46,
+   "body_battery_min": 9,
+   "bb_recharge": 0,
+   "bb_depense": 31,
+   "stress": 56,
+   "stress_eleve_min": 43,
    "im_moderees": 0,
    "im_intenses": 0,
    "statut_vfc": "BALANCED",
    "vfc_bas": 62,
    "vfc_haut": 101
+  },
+  "2027-01-02": {
+   "body_battery": 9,
+   "body_battery_min": 6,
+   "bb_recharge": 0,
+   "bb_depense": 3,
+   "stress": 54,
+   "stress_eleve_min": 8,
+   "im_moderees": 0,
+   "im_intenses": 0
   }
  },
  "activites": {
@@ -2978,8 +2994,8 @@
  },
  "age_forme": {
   "age_forme": 18,
-  "date": "2026-12-31",
-  "jours_intenses": 2.1,
+  "date": "2027-01-02",
+  "jours_intenses": 1.8,
   "jours_intenses_cible": 3
  }
 }
